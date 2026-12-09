@@ -14,7 +14,7 @@ them from your own files. Both startup files load the shared environment
 | `tools.zsh` | nvm, pyenv, kubectl completion. |
 | `aliases.zsh` | Kubernetes, Docker, notification, terminal and editor helpers. |
 | `git.zsh` | `gtree` and the `gwt*` worktree commands with completion. |
-| `lima.zsh` | Lima AI sandbox helpers (`ai-sandbox-bake`, `ai-sandbox-clone`, `ai-sandbox`, `ai-sandbox-baton`), defined only when `limactl` is installed. |
+| `lima.zsh` | Lima AI sandbox helpers (`ai-sandbox-bake`, `ai-sandbox-clone`, `ai-sandbox`), defined only when `limactl` is installed. |
 
 The Lima AI sandbox VM clones this repo to `~/.dotfiles` and sources
 `shell/zshrc` from its own `~/.zshrc`.

@@ -112,9 +112,9 @@ automatically-unhide-macos-hidden-apps = false
 
     # Focus apps by keybind
     alt-enter = 'exec-and-forget open -a "iTerm"'
-    alt-shift-enter = 'exec-and-forget open -a "Ghostty"'
+    alt-shift-enter = 'exec-and-forget open -a "ChatGPT"'
     alt-c = 'exec-and-forget open -a "Google Chrome"'
-    alt-shift-c = 'exec-and-forget open -a "Claude"'
+    alt-shift-c = 'exec-and-forget open -a "ChatGPT"'
     alt-t = 'exec-and-forget open -a "Linear"'
     alt-d = 'exec-and-forget open -a "Discord"'
     alt-i = 'exec-and-forget open -a "Messages"'
@@ -122,8 +122,7 @@ automatically-unhide-macos-hidden-apps = false
     alt-f = 'exec-and-forget open -a "Firefox"'
     alt-g = 'exec-and-forget open -a "Gather"'
 
-    alt-o = ['exec-and-forget open "obsidian://open?vault=allthenotes"', 'workspace 1']
-    alt-shift-o = ['exec-and-forget open "obsidian://open?vault=unicorn"', 'workspace 2']
+    alt-o = 'exec-and-forget open -a "obsidian"'
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#move-node-to-workspace
     alt-shift-1 = 'move-node-to-workspace 1'

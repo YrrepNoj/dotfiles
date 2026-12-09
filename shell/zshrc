@@ -13,3 +13,11 @@ for _dotfiles_module in prompt tools aliases git lima; do
   source "$_dotfiles_shell/$_dotfiles_module.zsh"
 done
 unset _dotfiles_shell _dotfiles_module
+
+
+alias cui-up='hdiutil attach ~/PrivateThings.dmg'
+alias cui-down='hdiutil detach /Volumes/PrivateThings'
+alias docker="podman"
+
+
+
