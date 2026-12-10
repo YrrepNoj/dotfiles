@@ -1,0 +1,13 @@
+.env
+tmp/
+
+AGENTS.md
+CLAUDE.md
+
+
+**/.claude/settings.local.json
+.claude/
+
+.worktrees/
+scratchpad/
+.scratchpad/
