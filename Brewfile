@@ -1,109 +1,79 @@
-tap "aws/tap"
-tap "defenseunicorns/tap"
-tap "filosottile/musl-cross"
-tap "fluxcd/tap"
-tap "googlecontainertools/kpt", "https://github.com/GoogleContainerTools/kpt.git"
-tap "goreleaser/tap"
-tap "homebrew/bundle"
-tap "homebrew/cask"
-tap "homebrew/cask-fonts"
-tap "homebrew/cask-versions"
-tap "homebrew/core"
-tap "homebrew/services"
-tap "koekeishiya/formulae"
-tap "yrrepnoj/yrrepnoj"
-brew "augeas"
-brew "aws-iam-authenticator"
-brew "sqlite"
-brew "python@3.10"
-brew "awscli", link: false
-brew "azure-cli"
-brew "bat"
-brew "glib"
-brew "python@3.9"
-brew "certbot"
-brew "cloc"
-brew "coreutils"
-brew "feh"
-brew "gawk"
-brew "git"
-brew "guile"
-brew "unbound"
-brew "gnutls"
-brew "libksba"
-brew "gnupg"
-brew "go"
-brew "gobject-introspection"
-brew "golangci-lint"
-brew "harfbuzz"
-brew "pango"
-brew "librsvg"
-brew "graphviz"
-brew "grep"
+tap "derailed/k9s"
+
+# Breadth-first version of find
+brew "bfs"
+
+# Cloudflare Tunnel client (formerly Argo Tunnel)
+brew "cloudflared"
+
+# Cross-platform make
+brew "cmake"
+
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+
+# Command-line fuzzy finder written in Go
+brew "fzf"
+
+# GitHub command-line tool
+brew "gh"
+
+# Kubernetes package manager
 brew "helm"
-brew "htop"
-brew "hugo"
-brew "istioctl"
+
+# Lightweight and flexible command-line JSON processor
 brew "jq"
-brew "k3d"
-brew "k9s"
-brew "kind"
-brew "kubernetes-cli"
-brew "krew"
-brew "kustomize"
-brew "make"
-brew "maven"
-brew "minikube"
+
+# Simple terminal UI for git commands
+brew "lazygit"
+
+# Implementation of the file(1) command
+brew "libmagic"
+
+# Postgres C API library
+brew "libpq"
+
+# Linux virtual machines
+brew "lima"
+
+# Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
-brew "nghttp2"
-brew "node"
-brew "nvm"
-brew "openjdk@11"
-brew "qemu"
-brew "podman"
+
+# Prompt theme engine for any shell
+brew "oh-my-posh"
+
+# Framework for managing multi-language pre-commit hooks
 brew "pre-commit"
-brew "python@3.8"
-brew "sops"
-brew "sshuttle"
-brew "stern"
-brew "telnet"
-brew "tfenv", link: false
+
+# Python version management
+brew "pyenv"
+
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+
+# Send macOS User Notifications from the command-line
+brew "terminal-notifier"
+
+# Terminal multiplexer
 brew "tmux"
+
+# Display directories as trees (with optional color/HTML output)
 brew "tree"
-brew "watch"
+
+# Ultra fast grep with query UI, fuzzy search, archive search, and more
+brew "ugrep"
+
+# Sends magic packets to wake up network-devices
+brew "wakeonlan"
+
+# Internet file retriever
 brew "wget"
-brew "wireshark"
-brew "yq"
-brew "zsh"
-brew "aws/tap/aws-sam-cli"
-brew "filosottile/musl-cross/musl-cross"
-brew "fluxcd/tap/flux"
-brew "googlecontainertools/kpt/kpt"
-brew "goreleaser/tap/goreleaser"
-brew "koekeishiya/formulae/skhd"
-brew "koekeishiya/formulae/yabai"
-brew "yrrepnoj/yrrepnoj/go-releaser-testing@0.0.4", link: false
-brew "yrrepnoj/yrrepnoj/go-releaser-testing@0.19.1"
-brew "yrrepnoj/yrrepnoj/zarf-test"
-cask "adobe-acrobat-reader"
-cask "alt-tab"
-cask "blackhole-64ch"
-cask "discord"
-cask "docker"
-cask "drawio"
-cask "font-inconsolata-go-nerd-font"
-cask "google-cloud-sdk"
-cask "iterm2"
-cask "joplin"
-cask "keycastr"
-cask "lens"
-cask "mattermost"
-cask "middleclick"
-cask "postman"
-cask "shiftit"
-cask "signal"
-cask "spotify"
-cask "vagrant"
-cask "visual-studio-code"
-cask "whichspace"
-cask "zoom"
+
+# Command-line interface for 1Password
+cask "nikitabobko/tap/aerospace"
+
+# Utility for customizing which browser to start
+cask "finicky"
